@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        Wallet JQuery
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+
+        .container{
+            max-width:400px;
+            margin:50px auto;
+        }
+
+        .saldo{
+            background:#f8f9fa;
+            padding:20px;
+            border-radius:10px;
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 class="text-center mb-4">
+
+        Mi Wallet
+
+    </h2>
+
+    <div id="mensaje"></div>
+
+    <div class="saldo">
+
+        <h5>Saldo Actual</h5>
+
+        <h3 id="balance">
+
+            $0
+
+        </h3>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>
+
+            Ingrese un monto
+
+        </label>
+
+        <input
+            type="number"
+            id="amount"
+            class="form-control">
+
+    </div>
+
+    <button
+        id="btnDepositar"
+        class="btn btn-success btn-block mb-2">
+
+        Depositar
+
+    </button>
+
+    <button
+        id="btnRetirar"
+        class="btn btn-danger btn-block">
+
+        Retirar
+
+    </button>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

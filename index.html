@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        Login Wallet
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+
+        .container{
+            max-width:400px;
+            margin:80px auto;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 class="text-center mb-4">
+
+        Iniciar Sesión
+
+    </h2>
+
+    <div id="mensaje"></div>
+
+    <form id="loginForm">
+
+        <div class="form-group">
+
+            <label>
+
+                Correo
+
+            </label>
+
+            <input
+                type="email"
+                id="correo"
+                class="form-control"
+                placeholder="Correo de prueba: bootcamp@gmail.com">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>
+
+                Contraseña
+
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                class="form-control"
+                placeholder="Contraseña de prueba: java2026">
+
+        </div>
+
+        <button
+            type="submit"
+            class="btn btn-primary btn-block">
+
+            Iniciar Sesión
+
+        </button>
+
+    </form>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+
+    // ==================================
+    // Credenciales de prueba
+    // ==================================
+
+    const correoValido =
+        "bootcamp@gmail.com";
+
+    const passwordValida =
+        "java2026";
+
+    // ==================================
+    // Evento submit JQuery
+    // ==================================
+
+    $("#loginForm").submit(function(e){
+
+        e.preventDefault();
+
+        let correo =
+            $("#correo").val();
+
+        let password =
+            $("#password").val();
+
+        if(
+            correo === correoValido &&
+            password === passwordValida
+        ){
+
+            $("#mensaje").html(`
+                <div class="alert alert-success">
+                    Login correcto.
+                    Redirigiendo...
+                </div>
+            `);
+
+            setTimeout(function(){
+
+                window.location.href =
+                    "wallet.html";
+
+            },1500);
+
+        }
+        else{
+
+            $("#mensaje").html(`
+                <div class="alert alert-danger">
+                    Credenciales incorrectas.
+                </div>
+            `);
+
+        }
+
+    });
+
+</script>
+
+</body>
+
+</html>
